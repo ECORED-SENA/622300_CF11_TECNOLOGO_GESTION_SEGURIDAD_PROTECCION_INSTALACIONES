@@ -10,7 +10,7 @@
       figure(data-aos="zoom-in").mb-0
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/G-GdXTxUQK0?si=7oxiztRKVljOOo4O" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption Video. Protección de Datos Personales: Ley 1581 de 2012
+        figcaption Video. Ley estatutaria 1581 de 2012: disposiciones generales para la protección de datos personales
       Separador
       #t_3_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
         h2 3.1 Naturaleza de los datos personales
@@ -120,16 +120,16 @@
               th.texto-left Descripción
           tbody
             tr
-              td.ajuste-border-tabla.texto-left.text-weight-bold Principio de necesidad
+              td.ajuste-border-tabla.texto-left Principio de necesidad
               td.texto-left La información debe utilizarse exclusivamente para fines propios del servicio, como verificar incidentes, analizar irregularidades o apoyar procesos de supervisión (ASIS International, 2012).
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Principio de reserva
+              td.ajuste-border-tabla.texto-left Principio de reserva
               td.texto-left El acceso al material debe permanecer limitado. Su divulgación requiere autorización formal debido al carácter sensible de la información registrada (ASIS International, 2012).
             tr
-              td.ajuste-border-tabla.texto-left.text-weight-bold Principio de integridad
+              td.ajuste-border-tabla.texto-left Principio de integridad
               td.texto-left Los registros no deben alterarse ni modificarse. Su conservación garantiza valor probatorio y correspondencia con los acontecimientos registrados (ASIS International, 2012).
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Principio de disponibilidad restringida
+              td.ajuste-border-tabla.texto-left Principio de disponibilidad restringida
               td.texto-left La información solo debe estar disponible para quienes la requieran dentro de sus funciones. Cada acceso o entrega debe quedar documentado (ASIS International, 2012).
 
 </template>

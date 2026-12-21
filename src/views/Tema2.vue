@@ -52,19 +52,19 @@
               th.texto-left Función estratégica
           tbody
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Peticiones
+              td.ajuste-border-tabla.texto-left Peticiones
               td.texto-left Permiten identificar necesidades, expectativas y demandas no satisfechas. Su análisis contribuye a ajustar o ampliar la oferta de productos y servicios.
             tr
-              td.ajuste-border-tabla.texto-left.text-weight-bold Quejas
+              td.ajuste-border-tabla.texto-left Quejas
               td.texto-left Informan sobre fallas en los procesos o en la prestación del servicio. Constituyen una fuente de diagnóstico para implementar mejoras internas.
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Reclamos
+              td.ajuste-border-tabla.texto-left Reclamos
               td.texto-left Expresan inconformidades que requieren corrección, compensación o respuesta institucional. Su adecuada gestión reduce riesgos y puede fortalecer la confianza del cliente.
             tr
-              td.ajuste-border-tabla.texto-left.text-weight-bold Sugerencias
+              td.ajuste-border-tabla.texto-left Sugerencias
               td.texto-left Aportan ideas para mejorar productos, servicios y experiencias. También permiten identificar oportunidades de innovación y nuevas necesidades del mercado.
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Felicitaciones
+              td.ajuste-border-tabla.texto-left Felicitaciones
               td.texto-left Validan las fortalezas del servicio e identifican las competencias más valoradas por los clientes. Además, fortalecen la motivación y la cultura organizacional.
       p.mb-0 La percepción del cliente permite identificar brechas entre el servicio esperado y el recibido, conforme al seguimiento de la satisfacción establecido en la ISO 10004.
       Separador
@@ -295,18 +295,18 @@
               th.texto-left Estado
           tbody
             tr
-              td.ajuste-border-tabla.texto-left.text-weight-bold Aumento del 20% en quejas por demoras en la entrega (logística externa).
+              td.ajuste-border-tabla.texto-left Aumento del 20 % en quejas por demoras en la entrega (logística externa).
               td.ajuste-border-tabla.texto-left Implementar un nuevo <i>software</i> de optimización de rutas.
               td.ajuste-border-tabla.texto-left Gerente de Logística
               td.ajuste-border-tabla.texto-left 3 meses
-              td.ajuste-border-tabla.texto-left Reducción del tiempo promedio de entrega en un 15%.
+              td.ajuste-border-tabla.texto-left Reducción del tiempo promedio de entrega en un 15 %.
               td.texto-left En progreso
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Sugerencias recurrentes para incluir una opción de pago A.
+              td.ajuste-border-tabla.texto-left Sugerencias recurrentes para incluir una opción de pago A.
               td.ajuste-border-tabla.texto-left Desarrollar e integrar la nueva pasarela de pago en el canal virtual.
               td.ajuste-border-tabla.texto-left Director de TI
               td.ajuste-border-tabla.texto-left 6 semanas
-              td.ajuste-border-tabla.texto-left El 10% de las transacciones se realizan a través del nuevo método.
+              td.ajuste-border-tabla.texto-left El 10 % de las transacciones se realizan a través del nuevo método.
               td.texto-left Completado
       p.mb-0 El seguimiento del plan permite evaluar resultados y realizar ajustes, convirtiendo la información de las PQRSF en oportunidades de mejora, innovación y fortalecimiento institucional.
 
