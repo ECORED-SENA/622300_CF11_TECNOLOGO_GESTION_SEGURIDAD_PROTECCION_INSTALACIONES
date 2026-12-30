@@ -310,7 +310,7 @@
             h4 Anexo 1. Orientaciones técnicas para consolidar y comunicar resultados operativos
             p.mb-0 Se invita a consultar el documento complementario #[b Anexo 1. Orientaciones técnicas para consolidar y comunicar resultados operativos] para profundizar en la consolidación, organización y comunicación de los resultados operativos.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Orientaciones_Tecnicas_Consolidar_Resultados_Operativos.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_01_Orientaciones_Tecnicas_Consolidar_Resultados_Operativos.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
@@ -346,7 +346,7 @@
             h4 Anexo 2. Criterios metodológicos para seleccionar y analizar variables de influencia
             p.mb-0 Se invita a consultar la lectura complementaria “#[b Anexo 2. Criterios metodológicos para seleccionar y analizar variables de influencia]”, con el fin de profundizar en su clasificación, medición y aplicación en el análisis operativo.
           .col-xl-2
-            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_02_Criterios_Metodologicos_Seleccionar_Variables.pdf')" target="_blank" type="application/pdf")
+            a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_02_Criterios_Metodologicos_Seleccionar_Variables.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
       Separador
